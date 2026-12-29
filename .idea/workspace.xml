@@ -1,0 +1,545 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="09123400-e84f-499f-979f-284b98b0facb" name="Changes" comment="add Summary">
+      <change afterPath="$PROJECT_DIR$/TASK.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dbnavigator.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dbnavigator.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <task path="$PROJECT_DIR$">
+          <activation />
+        </task>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="Diplom" type="f1a62948:ProjectNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="Diplom" type="f1a62948:ProjectNode" />
+                <item name="Run Configurations" type="7b0102dc:RunConfigurationsNode" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectId" id="2QHVtVIR5vvsdpQrnSQ9BSz7lgP" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/NetologiDZ/avtotest/DZ8SQL&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;SDKs&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.50574714&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settingsdialog.project.gradle&quot;,
+    &quot;two.files.diff.last.used.file&quot;: &quot;D:/NetologiDZ/avtotest/Diplom/src/test/java/ru/netology/data/DataHelper.java&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\NetologiDZ\avtotest\Diplom\documents\screenshot" />
+      <recent name="D:\NetologiDZ\avtotest\Diplom\gate-simulator" />
+      <recent name="D:\NetologiDZ\avtotest\Diplom" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Gradle.CardPayment.shouldErrorBuyATourDeclinedCard">
+    <configuration name="CardCredit.shouldErrorWithNumbersInOwner" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":test" />
+            <option value="--tests" />
+            <option value="&quot;ru.netology.tests.TourPurchaseTest$CardCredit.shouldErrorWithNumbersInOwner&quot;" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <ForceTestExec>true</ForceTestExec>
+      <method v="2" />
+    </configuration>
+    <configuration name="CardPayment.shouldErrorBuyATourDeclinedCard" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":test" />
+            <option value="--tests" />
+            <option value="&quot;ru.netology.tests.TourPurchaseTest$CardPayment.shouldErrorBuyATourDeclinedCard&quot;" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <ForceTestExec>true</ForceTestExec>
+      <method v="2" />
+    </configuration>
+    <configuration name="CardPayment.shouldErrorIncompleteCardNumber" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":test" />
+            <option value="--tests" />
+            <option value="&quot;ru.netology.tests.TourPurchaseTest$CardPayment.shouldErrorIncompleteCardNumber&quot;" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <ForceTestExec>true</ForceTestExec>
+      <method v="2" />
+    </configuration>
+    <configuration name="CardPayment.shouldErrorNonexistentCardNumber" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":test" />
+            <option value="--tests" />
+            <option value="&quot;ru.netology.tests.TourPurchaseTest$CardPayment.shouldErrorNonexistentCardNumber&quot;" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <ForceTestExec>true</ForceTestExec>
+      <method v="2" />
+    </configuration>
+    <configuration name="CardPayment.shouldSuccessfullyBuyATourApprovedCard" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":test" />
+            <option value="--tests" />
+            <option value="&quot;ru.netology.tests.TourPurchaseTest$CardPayment.shouldSuccessfullyBuyATourApprovedCard&quot;" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <ForceTestExec>true</ForceTestExec>
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="docker-deploy" factoryName="docker-compose.yml" temporary="true">
+      <deployment type="docker-compose.yml">
+        <settings />
+      </deployment>
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="docker-deploy" factoryName="dockerfile" temporary="true">
+      <deployment type="dockerfile">
+        <settings />
+      </deployment>
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Gradle.CardPayment.shouldErrorBuyATourDeclinedCard" />
+        <item itemvalue="Gradle.CardPayment.shouldSuccessfullyBuyATourApprovedCard" />
+        <item itemvalue="Gradle.CardPayment.shouldErrorIncompleteCardNumber" />
+        <item itemvalue="Gradle.CardPayment.shouldErrorNonexistentCardNumber" />
+        <item itemvalue="Gradle.CardCredit.shouldErrorWithNumbersInOwner" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="SvnConfiguration">
+    <configuration>C:\Users\t0rm0\AppData\Roaming\Subversion</configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="09123400-e84f-499f-979f-284b98b0facb" name="Changes" comment="" />
+      <created>1685010714322</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1685010714322</updated>
+    </task>
+    <task id="LOCAL-00001" summary="First commit">
+      <created>1685116134500</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1685116134500</updated>
+    </task>
+    <task id="LOCAL-00002" summary="remove junk">
+      <created>1685120224832</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1685120224832</updated>
+    </task>
+    <task id="LOCAL-00003" summary="remove junk">
+      <created>1685120254100</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1685120254100</updated>
+    </task>
+    <task id="LOCAL-00004" summary="fix name">
+      <created>1685128684830</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1685128684830</updated>
+    </task>
+    <task id="LOCAL-00005" summary="версия 0.2">
+      <created>1685888050600</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1685888050600</updated>
+    </task>
+    <task id="LOCAL-00006" summary="версия 0.2">
+      <created>1685888144137</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1685888144137</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Доработка от 04.06">
+      <created>1685888933808</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1685888933808</updated>
+    </task>
+    <task id="LOCAL-00008" summary="Доработка от 05.06">
+      <created>1685978569821</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1685978569821</updated>
+    </task>
+    <task id="LOCAL-00009" summary="add README">
+      <created>1685982881355</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1685982881355</updated>
+    </task>
+    <task id="LOCAL-00010" summary="доработка от 06.06">
+      <created>1686065876516</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1686065876516</updated>
+    </task>
+    <task id="LOCAL-00011" summary="успешная настройка работы с БД">
+      <created>1686158357358</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1686158357358</updated>
+    </task>
+    <task id="LOCAL-00012" summary="07.06">
+      <created>1686158429105</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1686158429105</updated>
+    </task>
+    <task id="LOCAL-00013" summary="12.06">
+      <created>1686585032355</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1686585032355</updated>
+    </task>
+    <task id="LOCAL-00014" summary="14.06">
+      <created>1686691585543</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1686691585543</updated>
+    </task>
+    <task id="LOCAL-00015" summary="15.06">
+      <created>1686781566149</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1686781566149</updated>
+    </task>
+    <task id="LOCAL-00016" summary="15.06 add tests">
+      <created>1686781586793</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1686781586793</updated>
+    </task>
+    <task id="LOCAL-00017" summary="15.06">
+      <created>1686781621822</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1686781621822</updated>
+    </task>
+    <task id="LOCAL-00018" summary="15.06">
+      <created>1686781972891</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1686781972891</updated>
+    </task>
+    <task id="LOCAL-00019" summary="15.06">
+      <created>1686781991300</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1686781991300</updated>
+    </task>
+    <task id="LOCAL-00020" summary="15.06">
+      <created>1686782053354</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1686782053354</updated>
+    </task>
+    <task id="LOCAL-00021" summary="15.06">
+      <created>1686782157297</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1686782157297</updated>
+    </task>
+    <task id="LOCAL-00022" summary="15.06.23">
+      <created>1686782204719</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1686782204719</updated>
+    </task>
+    <task id="LOCAL-00023" summary="15.06. Обновил план запуска">
+      <created>1686783265763</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1686783265763</updated>
+    </task>
+    <task id="LOCAL-00024" summary="15.06. Обновлен план запуска">
+      <created>1686783311757</created>
+      <option name="number" value="00024" />
+      <option name="presentableId" value="LOCAL-00024" />
+      <option name="project" value="LOCAL" />
+      <updated>1686783311757</updated>
+    </task>
+    <task id="LOCAL-00025" summary="15.06. Обновлен план запуска">
+      <created>1686783428709</created>
+      <option name="number" value="00025" />
+      <option name="presentableId" value="LOCAL-00025" />
+      <option name="project" value="LOCAL" />
+      <updated>1686783428709</updated>
+    </task>
+    <task id="LOCAL-00026" summary="15.06. Обновлен план запуска">
+      <created>1686783506465</created>
+      <option name="number" value="00026" />
+      <option name="presentableId" value="LOCAL-00026" />
+      <option name="project" value="LOCAL" />
+      <updated>1686783506465</updated>
+    </task>
+    <task id="LOCAL-00027" summary="15.06. Обновлен план запуска">
+      <created>1686783576250</created>
+      <option name="number" value="00027" />
+      <option name="presentableId" value="LOCAL-00027" />
+      <option name="project" value="LOCAL" />
+      <updated>1686783576250</updated>
+    </task>
+    <task id="LOCAL-00028" summary="15.06. Обновлен план запуска">
+      <created>1686783623853</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
+      <option name="project" value="LOCAL" />
+      <updated>1686783623853</updated>
+    </task>
+    <task id="LOCAL-00029" summary="15.06. Обновлен план запуска">
+      <created>1686783662095</created>
+      <option name="number" value="00029" />
+      <option name="presentableId" value="LOCAL-00029" />
+      <option name="project" value="LOCAL" />
+      <updated>1686783662095</updated>
+    </task>
+    <task id="LOCAL-00030" summary="15.06. Обновлен план запуска">
+      <created>1686783713558</created>
+      <option name="number" value="00030" />
+      <option name="presentableId" value="LOCAL-00030" />
+      <option name="project" value="LOCAL" />
+      <updated>1686783713558</updated>
+    </task>
+    <task id="LOCAL-00031" summary="15.06. Обновлен план запуска">
+      <created>1686783788244</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1686783788244</updated>
+    </task>
+    <task id="LOCAL-00032" summary="15.06. Обновлен план запуска">
+      <created>1686783844330</created>
+      <option name="number" value="00032" />
+      <option name="presentableId" value="LOCAL-00032" />
+      <option name="project" value="LOCAL" />
+      <updated>1686783844330</updated>
+    </task>
+    <task id="LOCAL-00033" summary="15.06. fix DataGenerator">
+      <created>1686836955588</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1686836955588</updated>
+    </task>
+    <task id="LOCAL-00034" summary="15.06. fix PurchasePage">
+      <created>1686836975569</created>
+      <option name="number" value="00034" />
+      <option name="presentableId" value="LOCAL-00034" />
+      <option name="project" value="LOCAL" />
+      <updated>1686836975569</updated>
+    </task>
+    <task id="LOCAL-00035" summary="15.06. rework and add tests">
+      <created>1686836998190</created>
+      <option name="number" value="00035" />
+      <option name="presentableId" value="LOCAL-00035" />
+      <option name="project" value="LOCAL" />
+      <updated>1686836998190</updated>
+    </task>
+    <task id="LOCAL-00036" summary="Доработка от 19.06">
+      <created>1687169379654</created>
+      <option name="number" value="00036" />
+      <option name="presentableId" value="LOCAL-00036" />
+      <option name="project" value="LOCAL" />
+      <updated>1687169379654</updated>
+    </task>
+    <task id="LOCAL-00037" summary="add reports">
+      <created>1687169406420</created>
+      <option name="number" value="00037" />
+      <option name="presentableId" value="LOCAL-00037" />
+      <option name="project" value="LOCAL" />
+      <updated>1687169406420</updated>
+    </task>
+    <task id="LOCAL-00038" summary="add Summary">
+      <created>1687259918156</created>
+      <option name="number" value="00038" />
+      <option name="presentableId" value="LOCAL-00038" />
+      <option name="project" value="LOCAL" />
+      <updated>1687259918156</updated>
+    </task>
+    <option name="localTasksCounter" value="39" />
+    <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="First commit" />
+    <MESSAGE value="remove junk" />
+    <MESSAGE value="fix name" />
+    <MESSAGE value="версия 0.2" />
+    <MESSAGE value="Доработка от 04.06" />
+    <MESSAGE value="Доработка от 05.06" />
+    <MESSAGE value="add README" />
+    <MESSAGE value="доработка от 06.06" />
+    <MESSAGE value="успешная настройка работы с БД" />
+    <MESSAGE value="07.06" />
+    <MESSAGE value="12.06" />
+    <MESSAGE value="14.06" />
+    <MESSAGE value="15.06 add tests" />
+    <MESSAGE value="15.06" />
+    <MESSAGE value="15.06.23" />
+    <MESSAGE value="15.06. Обновил план запуска" />
+    <MESSAGE value="15.06. Обновлен план запуска" />
+    <MESSAGE value="15.06. fix DataGenerator" />
+    <MESSAGE value="15.06. fix PurchasePage" />
+    <MESSAGE value="15.06. rework and add tests" />
+    <MESSAGE value="Доработка от 19.06" />
+    <MESSAGE value="add reports" />
+    <MESSAGE value="add Summary" />
+    <option name="LAST_COMMIT_MESSAGE" value="add Summary" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand>
+      <path>
+        <item name="Diplom" type="b2602c69:ProjectViewProjectNode" />
+        <item name="dir{file://D:/NetologiDZ/avtotest/Diplom}" type="462c0819:PsiDirectoryNode" />
+      </path>
+    </expand>
+    <select />
+  </component>
+</project>
